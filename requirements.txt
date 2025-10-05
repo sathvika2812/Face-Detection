@@ -1,0 +1,8 @@
+opencv-python
+dlib
+mtcnn
+face-recognition
+ultralytics
+imutils
+numpy
+tensorflow
